@@ -1,0 +1,123 @@
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 大模型权重文件
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.trt
+*.pb
+*.tflite
+*.weights
+*.bin
+*.safetensors
+weights/
+models/
+
+# 数据集和示例数据
+data/
+datasets/
+samples/
+examples/
+demo_data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.webp
+*.mp4
+*.avi
+*.mov
+*.gif
+
+# 日志和输出文件
+*.log
+logs/
+wandb/
+mlruns/
+runs/
+outputs/
+results/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+cache/
+
+# 大型第三方库和二进制文件
+*.exe
+*.dll
+*.so
+*.dylib
+*.whl
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# 系统目录
+$RECYCLE.BIN/
+System Volume Information/
+found.000/
+.Trash-1000/
+
+# 个人目录（根据实际情况调整）
+Desktop/
+BaiduSyncdisk/
+cuda app/
+clash/
+algo/
+bevfusion/
+bishe/
+nuscenes/
+个人文件夹/
+学习资料-指纹导.pptx/
+后续资料.zip/
